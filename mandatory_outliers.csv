@@ -1,0 +1,5 @@
+﻿column,Q1,Q3,IQR,lower_bound,upper_bound,outliers_count
+rectal_temperature,37.8,38.5,0.7000000000000028,36.74999999999999,39.550000000000004,14
+pulse,48.0,88.0,40.0,-12.0,148.0,5
+respiratory_rate,18.5,36.0,17.5,-7.75,62.25,17
+packed_cell_volume,38.0,52.0,14.0,17.0,73.0,3
